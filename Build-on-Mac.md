@@ -1,4 +1,4 @@
-The following page on installing gramps (another pygtk app) got me started -- it may help if you have questions about anything that follows.
+The following page on installing gramps (another pygtk app) got me started -- it may help if you have questions about anything that follows.<br>
 http://developers.gramps-project.org/tiki-index.php?page=Mac+OS+X+X11
 
 That page gives basic instructions -- one thing I didn't see right away is that you need to activate the unstable packages from fink in order to get the latest pygtk packages (otherwise all it has is gtk1 stuff -- ugh). To do this, I used the FinkCommander preferences dialog -- I couldn't figure out what the equivalent of /etc/apt/sources.list was on the mac/fink set up.
@@ -13,15 +13,13 @@ I used python2.4 for all of these because python2.5 packages were not available 
 * pygobject2-py24
 
 After doing this, I tested pygtk with the following... quartz-wm launches an X window manager. The python code is just to test the pygtk installation.
-[[code]]
-$ quartz-wm&
+<pre>$ quartz-wm&
 $ python2.4
 >>> import gtk
 >>> w = gtk.Window()
 >>> w.add(gtk.Label("Hello World"))
 >>> w.show_all()
->>> gtk.main()
-[[code]]
+>>> gtk.main()</pre>
 If it all works, you should see a window appear with the text "Hello World". To exit, hit Control-C or Open-Apple-Period to interrupt the mainloop. Then you can type "Control-D" to exit python.
 
 Finally, we need PIL, which should be installable as
@@ -32,8 +30,7 @@ However, as of my attempt, out-of-the-box PIL did not have proper PNG support. S
 
 Then, build using the following steps (this assumes you have the Apple Developer Kit installed, which provides all the basic tools, such as a C compiler...)
 
-[[code]]
-**$** **tar -jxf zlib-1.2.3.tar.bz2**
+<pre>**$** **tar -jxf zlib-1.2.3.tar.bz2**
 **$ cd zlib-1.2.3**
 **$ ./configure --prefix=/sw**
 Checking for gcc...
@@ -74,20 +71,14 @@ cd /sw//lib; if test -f libz.1.2.3.dylib; then \
   (ldconfig || true)  >/dev/null 2>&1; \
 fi
 cp zlib.3 /sw//share/man/man3
-chmod 644 /sw//share/man/man3/zlib.3
-
-
-[[code]]
+chmod 644 /sw//share/man/man3/zlib.3</pre>
 Now, we can rebuild PIL with the following:
 
 $ fink rebuild pil-py24
-[[code]]
-$ fink rebuild pil-py24
-[[code]]
+<pre>$ fink rebuild pil-py24</pre>
 
 There will be a lot of output -- we'll want to check for the following:
-[[code]]
---------------------------------------------------------------------
+<pre>--------------------------------------------------------------------
 PIL 1.1.5 BUILD SUMMARY
 --------------------------------------------------------------------
 version       1.1.5
@@ -98,17 +89,16 @@ platform      darwin 2.4.3 (#1, Aug  8 2007, 17:35:41)
 --- JPEG support ok
 --- ZLIB (PNG/ZIP) support ok
 *** FREETYPE2 support not available
---------------------------------------------------------------------
-[[code]]
+--------------------------------------------------------------------</pre>
 As long as it says "ZLIB (PNG/ZIP) support ok", we should be good to go.
 
-Now, check out the Gourmet source using cvs as described [[http://sourceforge.net/cvs/?group_id=108118|here]].
+Now, check out the Gourmet source using cvs as described [http://sourceforge.net/cvs/?group_id=108118 here].
 
 Finally, do the following to install:
 
 $ sudo python2.4 setup.py install
 
-And to run...
+And to run...<br>
 $ gourmet
 
 This works!!! There are still OSX specific bugs of course, but I'll start working those out now that I have a working installation.
