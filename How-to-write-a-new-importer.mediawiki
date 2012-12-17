@@ -1,14 +1,10 @@
 Gourmet's importers live in...
-[[code]]
-src/lib/importers/
-
-[[code]]
-The base class for all importers is called, "importer" and it is stored in the file called importer.py
+<pre>src/lib/importers/</pre>
+The base class for all importers is called, "importer" and it is stored in the file called importer.py<br>
 Every importer subclasses (or at least uses) the importer base class.
 
 I always find it useful when playing with python programs to just see how things work at the python shell. Here's an example of some python code typed at the shell to make use of the importer interface:
-[[code]]
->>> import gourmet.recipeManager
+<pre>>>> import gourmet.recipeManager
 >>> import gourmet.importers.importer
 Loading  gnomeprint  failed: trying  win
 Loading  win  failed: trying  lpr
@@ -23,16 +19,14 @@ Loading  win  failed: trying  lpr
 >>> importer.add_item('cheese')
 >>> importer.add_key('cheese')
 >>> importer.commit_ing()
->>> importer.commit_rec()
-[[code]]
-As you can see, the recipe importing is quite simple -- start_rec() starts a new recipe and commit_rec() finishes it. In the between time, you can add [[recipe attributes]] to the .rec attribute, which is a dictionary.
+>>> importer.commit_rec()</pre>
+As you can see, the recipe importing is quite simple -- start_rec() starts a new recipe and commit_rec() finishes it. In the between time, you can add [[Recipe attributes]] to the .rec attribute, which is a dictionary.
 
 The model for the importer is a model useful for nearly all recipe formats you might import -- formats where you will get one recipe at a time (i.e. recipes then ingredients). If you have a database to import where the ingredients are separated out into a different table, you will have to do things a little bit differently.
 
-When you instantiate the base importer class, there are some keyword arguments you can use for convenience.
-Here's a copy of the documentation for the base importer's __init__ method:
-[[code]]
-    def __init__ (self, rd, threaded=False, total=0, prog=None, do_markup=True,conv=None,rating_converter=None):
+When you instantiate the base importer class, there are some keyword arguments you can use for convenience.<br>
+Here's a copy of the documentation for the base importer's <u>init</u> method:
+<pre>    def __init__ (self, rd, threaded=False, total=0, prog=None, do_markup=True,conv=None,rating_converter=None):
         """
         do_markup should be True if instructions and modifications
         come to us as plain text (i.e. if we need to escape < and &,
@@ -55,8 +49,7 @@ Here's a copy of the documentation for the base importer's __init__ method:
         prog is our current progress-bar/progress-tracking method.
 
         rd is our recipe database instance.
-        """
-[[code]]
+        """</pre>
 
 For most plain text imports, you'll want to use the setting do_markup=True and convert_ratings to True.
 
@@ -64,8 +57,6 @@ To write a script to do a one-time import, this page covers all you need to know
 
 To "register" your importer with gourmet so it will show up in the user interface, you need to include it in the file:
 
-[[code]]
-src/lib/importers/__init__.py
-[[code]]
+<pre>src/lib/importers/__init__.py</pre>
 
 The format there is a bit complicated, but if you just copy the setup of the other importers, you should be all set.
