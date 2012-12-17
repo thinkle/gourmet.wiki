@@ -1,0 +1,26 @@
+==Ubuntu==
+Ubuntu users are encouraged to use the Gourmet PPA to test the latest and greatest releases: https://launchpad.net/~thomas-hinkle/+archive/gourmet
+==Linux==
+For linux users of debian-based systems (such as Debian and Ubuntu) and of RPM-based systems, there are pre-made .deb and .rpm packages that will take care of installation.<br>
+For other users, you need to install from source and make sure you have the dependencies.<br>
+The latest installation instructions will always be in the source in the README<br>
+Minimum Requirements
+#  Python 2.3 (2.4 is recommended)
+#  PyGTK > 2.3.9 and PyGNOME
+: (Note: with pygtk > 2.5, pygnome bindings have been split up. To print, you'll need e.g. the python-gnome2-extras package as well as the the python-gnome2 package).
+#  libglade
+#  sqlite & Python Sqlite2 bindings
+#  distutils (to install). Provided by python-dev package.
+#  Python Imaging Libraries (PIL)
+Extra Requirements
+#  For RTF support, you will need the PyRTF library available at [http://pyrtf.sourceforge.net/ http://pyrtf.sourceforge.net]
+#  python-poppler, for printing and PDF export. 
+Install<br>
+As root, issue
+<pre>python setup.py install</pre>
+That should be all you need. You can now simply issue
+<pre>gourmet</pre>
+from the commandline. Alternatively, use the nifty launcher installed in /usr/share/applications/<br>
+Gourmet also has commandline options, most of which should not be needed by an average user. Issuing
+<pre>gourmet --help</pre>
+will get you help for those options.
