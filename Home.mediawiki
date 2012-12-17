@@ -5,5 +5,3 @@ Welcome to the Gourmet Wiki. This is designed to be living documentation for Gou
 [[Development]]
 
 [[Installation]]
-
-[[Tutorials and Tips]]
