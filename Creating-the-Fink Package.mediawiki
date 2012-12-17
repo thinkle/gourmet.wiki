@@ -1,6 +1,5 @@
 To create the fink package, you need to create a gourmet.info file containing the following:
-[[code]]
-Package: gourmet
+<pre>Package: gourmet
 Version: 0.13.6
 Revision: 1
 Source: mirror:sourceforge:grecipe-manager/%n-%v.tar.gz
@@ -13,27 +12,23 @@ Source-MD5: 19d2b14049fe54fe4d8e55293f77fdb4
 CompileScript: echo no compiling necessary - installing to %i
 InstallScript: <<
 python2.4 setup.py install --root=%i --prefix=
-<<
-[[code]]
+<<</pre>
 If you're on a mac, be careful copying the above, as fink will complain about mac style linebreaks (which is what copied by default from my browser when I copied similar lines from a tutorial).
 
-You then want to save that file into the following location:
+You then want to save that file into the following location:<br>
 /sw/fink/dists/local/main/finkinfo/gourmet.info
 
 Now, you can run:
-[[code]]
-$ fink validate
+<pre>$ fink validate
 $ fink fetch gourmet
 ...
 $ fink -m --build-as-nobody rebuild gourmet
 ...
 Reading Package Lists... Done
 Building Dependency Tree... Done
-$
-[[code]]
+$</pre>
 Now you can install gourmet and run it to make sure it worked!
-[[code]]
-$ fink install gourmet
+<pre>$ fink install gourmet
 ...
 Setting up gourmet (0.13.6-1) ...
 $ gourmet
@@ -42,10 +37,8 @@ Loading  win  failed: trying  lpr
 No gnome player
 No windows player
 Player is  gourmet.sound.Player
-...
+...</pre>
 
-[[code]]
-
-Further resources:
-http://finkproject.org/doc/packaging/index.php
+Further resources:<br>
+http://finkproject.org/doc/packaging/index.php<br>
 http://finkproject.org/doc/quick-start-pkg/index.php
