@@ -4,6 +4,6 @@ Welcome to the Gourmet Wiki. This is designed to be living documentation for Gou
 
 [[Development]]
 
-[[Installation and Development|Installation]]
+[[Installation]]
 
 [[Tutorials and Tips]]
