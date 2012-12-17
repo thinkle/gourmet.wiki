@@ -1,0 +1,11 @@
+This page is meant to provide supplemental support for development / documenting gourmet code.
+
+Here are some quick tutorials for tasks many people are likely to do:
+
+* [[How to write a new importer]]
+
+Here's a page for planning the **future** of Gourmet:
+* [[TODO]]
+* [[Plugins]]
+* [[Interface Ideas|User Interface Ideas]]
+* [[File Format]]
