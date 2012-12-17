@@ -6,31 +6,28 @@ To do so, the first step will be to get fink set up and running. The following i
 
 Once you have Fink set up, you can install Gourmet in a number of ways. The first way listed (from source) gets you the latest code but is the most work. Scroll down a bit for the easiest way (from a fink .deb package).
 
-===**From Source**===
+==='''From Source'''===
 
-Here is a file on building gourmet "from source" so to speak:
-[[Build on Mac]]
+Here is a file on building gourmet "from source" so to speak:<br>
+[[Build on Mac]]<br>
 This will get you the latest version of Gourmet. If you are up to doing this, you may want to help the project by volunteering to package Gourmet.
 
 Using the above, we have created a fink package.
 
 [[Creating the Fink Package]]
 
-===**From a .deb Package**===
+==='''From a .deb Package'''===
 
 You can download that fink package, which should take care of all of the dependencies for you. You'll still need to get fink and X11 working yourself. The fink packages look like the following: gourmet_0.13.6-1_darwin-i386.deb. You can tell it's a mac package because it has "darwin" in the name.
 
 Once you have the package, you can install using
 
-[[code]]
-$ dpkg -i gourmet_0.13.6-1_darwin-i386.deb
-[[code]]
+<pre>$ dpkg -i gourmet_0.13.6-1_darwin-i386.deb</pre>
 
 (replace gourmet_0.13.6-1_darwin-i386.deb with the name of the file, which will reflect the version you downloaded)
 
 If you don't have all of the dependencies installed, you will get an error that looks something like this
-[[code]]
-$ sudo dpkg -i gourmet_0.13.6-1_darwin-i386.deb
+<pre>$ sudo dpkg -i gourmet_0.13.6-1_darwin-i386.deb
 Selecting previously deselected package gourmet.
 (Reading database ... 39142 files and directories currently installed.)
 Unpacking gourmet (from gourmet_0.13.6-1_darwin-i386.deb) ...
@@ -40,22 +37,15 @@ dpkg: dependency problems prevent configuration of gourmet:
 /sw/bin/dpkg: error processing gourmet (--install):
  dependency problems - leaving unconfigured
 Errors were encountered while processing:
- gourmet
-[[code]]
+ gourmet</pre>
 
 As you might guess, you can fix this error by installing the package it's complaining it doesn't have -- in this case, reportlab-py24. We can do this using one of the following (if apt-get fails, fink may work):
 
-[[code]]
-$ apt-get install reportlab-py24
-[[code]]
+<pre>$ apt-get install reportlab-py24</pre>
 or
-[[code]]
-$ fink install reportlab-py24
-[[code]]
+<pre>$ fink install reportlab-py24</pre>
 
 Repeat as necessary until you have all of the necessary packages installed, including Gourmet!
 
 To run Gourmet, you will need to type gourmet from the terminal:
-[[code]]
-$ gourmet
-[[code]]
+<pre>$ gourmet</pre>
