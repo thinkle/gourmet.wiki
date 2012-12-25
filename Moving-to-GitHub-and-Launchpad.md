@@ -1,4 +1,4 @@
-We're alive, and moving to Github and Launchpad!
+## We're alive, and moving to Github and Launchpad!
 
 As visitors to our website and project pages on sourceforge.net probably have noticed, there hasn't been too much activity in the past couple of months (or should we say: two years) when it comes to answering questions on the forums, dealing with bug reports, or releasing new versions of Gourmet Recipe Manager. 
 This is mostly due that we're severely understaffed -- both the project maintainer (Tom) and the other active developer (Bernhard) are quite busy with other things. 
