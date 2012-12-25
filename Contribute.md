@@ -1,0 +1,13 @@
+If you'd like to contribute, it's best to follow established GitHub practices by forking the repository, picking an [issue](https://github.com/thinkle/gourmet/issues) to work on, posting a little comment expressing your intent to make sure nobody else is already working on it, hacking on the code, and when ready, pushing to your forked repo, and filing a pull request.
+
+We'd kindly ask you to stick to a _one issue = one commit = one pull request_ policy whenever possible, with an expressive commit message mentioning the issue it's supposed to fix on the last line (like so: "Fixes #123."). (That way, the corresponding issue gets fixed automatically when merging the commit.)
+
+Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](https://github.com/thinkle/gourmet/wiki/Development) and [Installation](https://github.com/thinkle/gourmet/wiki/Installation) wiki articles for starters.
+
+Currently, our most pressing issues are:
+* [Release a Windows version](https://github.com/thinkle/gourmet/issues/76). We're having problems with (py)Gtk and py2exe, so if you have some experience in that field or just want to give this a shot, go ahead!
+* Code cleanup. Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk widgets, database backends, etc). Also, there are still large portions of commented-out code where something already got replaced by something else, or python modules that aren't actually imported anywhere else anymore. All of this could use some sweeping.
+
+We also have a [TODO](https://github.com/thinkle/gourmet/wiki/TODO) list, but it's rather outdated and needs some cleanup itself.
+
+Stay tuned for updates of this wiki page, as there's more to come!
