@@ -9,6 +9,7 @@ Currently, our most pressing issues are:
 * Fix a bug related to previous (Metakit? -> ) SQLite -> SQLAlchemy upgrades that didn't convert (at least) some ["pickled"](http://docs.python.org/2/library/pickle.html) booleans and that's biting many users now, see e.g. https://bugzilla.redhat.com/show_bug.cgi?id=659994 or https://sourceforge.net/projects/grecipe-manager/forums/forum/371768/topic/4863028
 * Enable MySQL support. See [issue #39](https://github.com/thinkle/gourmet/issues/39) and http://blog.henrygis.com/2011/02/setting-up-gourmet-recipe-manager-part.html
 * Code cleanup. Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk widgets, database backends, etc). Also, there are still large portions of commented-out code where something already got replaced by something else, or python modules that aren't actually imported anywhere else anymore. All of this could use some sweeping.
+* We could also use some more documentation, both for users and for developers (i.e. by adding comments to the source code).
 
 We also have a [TODO](https://github.com/thinkle/gourmet/wiki/TODO) list, but it's rather outdated and needs some cleanup itself.
 
