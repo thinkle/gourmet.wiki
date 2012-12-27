@@ -2,16 +2,16 @@ If you'd like to contribute, it's best to follow established GitHub practices by
 
 We'd kindly ask you to stick to a _one issue = one commit = one pull request_ policy whenever possible, with an expressive commit message mentioning the issue it's supposed to fix on the last line (like so: "Fixes #123."). (That way, the corresponding issue gets fixed automatically when merging the commit.)
 
-Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](https://github.com/thinkle/gourmet/wiki/Development) and [Installation](https://github.com/thinkle/gourmet/wiki/Installation) wiki articles for starters.
+Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) and [Installation](Installation) wiki articles for starters.
 
 Currently, our most pressing issues are:
 * [Release a Windows version](https://github.com/thinkle/gourmet/issues/76). We're having problems with (py)Gtk and py2exe, so if you have some experience in that field or just want to give this a shot, go ahead!
 * Fix a bug related to previous (Metakit? -> ) SQLite -> SQLAlchemy upgrades that didn't convert (at least) some ["pickled"](http://docs.python.org/2/library/pickle.html) booleans and that's biting many users now, see e.g. https://bugzilla.redhat.com/show_bug.cgi?id=659994 or https://sourceforge.net/projects/grecipe-manager/forums/forum/371768/topic/4863028
 * Enable MySQL support. See [issue #39](https://github.com/thinkle/gourmet/issues/39) and http://blog.henrygis.com/2011/02/setting-up-gourmet-recipe-manager-part.html
-* Code cleanup. Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk widgets, database backends, etc). Also, there are still large portions of commented-out code where something already got replaced by something else, or python modules that aren't actually imported anywhere else anymore. All of this could use some sweeping.
+* Code cleanup. Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk components as in [gourmet/FileChooserSaveAs.py](../blob/master/gourmet/FileChooserSaveAs.py), database backends, etc). Also, there are still large portions of commented-out code where something already got replaced by something else, or python modules that aren't actually imported anywhere else anymore. All of this could use some sweeping.
 * We could also use some more documentation, both for users and for developers (i.e. by adding comments to the source code).
 * We'd like to turn our current [web page](http://thinkle.github.com/gourmet/) into an actual web _site_. It should retain most of the current visual elements (icon, color scheme, Lobster font) but use [Jekyll](https://help.github.com/articles/using-jekyll-with-pages) to provide a news blog into which we'll then feed our old news items back from sourceforge times, and that we're going to use for future announcements (e.g. for releases). To work on the web site, just fork our repo and check out the gh-pages branch.
 
-We also have a [TODO](https://github.com/thinkle/gourmet/wiki/TODO) list, but it's rather outdated and needs some cleanup itself.
+We also have a [TODO](TODO) list, but it's rather outdated and needs some cleanup itself.
 
 Stay tuned for updates of this wiki page, as there's more to come!
