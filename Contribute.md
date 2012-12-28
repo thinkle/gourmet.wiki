@@ -12,7 +12,7 @@ Currently, our most pressing issues are:
  * Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk components as in [gourmet/gtk_extras/dialog_extras.py](../blob/master/gourmet/gtk_extras/dialog_extras.py), database backends, etc).
  * Also, there are still large portions of commented-out code where something already got replaced by something else, 
  * or python modules that aren't actually imported anywhere else anymore (example: [3daaba2db](../commit/3daaba2dbb865272cb5b1b96d14eca3fe5deeaf7)). 
- * Use pyflakes, pylint or pychecker etc. to detect unnecessary imports etc.
+ * Use pyflakes, pylint or pychecker etc. to detect unnecessary imports etc. I find it _very_ useful to use e.g. the Eclipse IDE with PyDev which features inline pylint checks!
 * We could also use some more documentation, both for users and for developers (i.e. by adding comments to the source code).
 * We'd like to turn our current [web page](http://thinkle.github.com/gourmet/) into an actual web _site_. It should retain most of the current visual elements (icon, color scheme, Lobster font) but use [Jekyll](https://help.github.com/articles/using-jekyll-with-pages) to provide a news blog into which we'll then feed our old news items back from sourceforge times, and that we're going to use for future announcements (e.g. for releases). To work on the web site, just fork our repo and check out the gh-pages branch.
 
