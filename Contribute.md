@@ -6,7 +6,7 @@ Our introductory material to the source code is currently rather sparse, but you
 
 Currently, our most pressing issues are:
 * [Release a Windows version](https://github.com/thinkle/gourmet/issues/76). We're having problems with (py)Gtk and py2exe, so if you have some experience in that field or just want to give this a shot, go ahead!
-* Fix a bug related to previous (Metakit? -> ) SQLite -> SQLAlchemy upgrades that didn't convert (at least) some ["pickled"](http://docs.python.org/2/library/pickle.html) booleans and that's biting many users now, see e.g. https://bugzilla.redhat.com/show_bug.cgi?id=659994 or https://sourceforge.net/projects/grecipe-manager/forums/forum/371768/topic/4863028 or, possibly related (though maybe not correctly diagnosed by the bug reporter), https://bugs.launchpad.net/gourmet/+bug/1010659
+* Fix [issue #678](https://github.com/thinkle/gourmet/issues/678).
 * Enable MySQL support. See [issue #39](https://github.com/thinkle/gourmet/issues/39) and http://blog.henrygis.com/2011/02/setting-up-gourmet-recipe-manager-part.html
 * Clean up build chain: our use of setup.py is currently a bit chaotic. We invoke distutils the right way (i.e. subclassing distutils.core.Command etc. in tools/gourmet_distutils.py), but then, we're e.g. running intltool-merge on every invocation of setup.py. Better only exectute intltool-merge as part of a setup.py command l build_plugins (as is already the case for build_desktop).
 Also, we should merge setup_win.py into setup.py (once we can produce a functional Windows installer again, that is!)
