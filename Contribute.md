@@ -9,8 +9,7 @@ Currently, our most pressing issues are:
 * Fix [issue #678](https://github.com/thinkle/gourmet/issues/678).
 * Enable MySQL support. See [issue #39](https://github.com/thinkle/gourmet/issues/39) and http://blog.henrygis.com/2011/02/setting-up-gourmet-recipe-manager-part.html
 * Clean up build chain: our use of setup.py is currently a bit chaotic. We invoke distutils the right way (i.e. subclassing distutils.core.Command etc. in tools/gourmet_distutils.py), but then, we're e.g. running intltool-merge on every invocation of setup.py. Better only exectute intltool-merge as part of a setup.py command l build_plugins (as is already the case for build_desktop).
-Also, we should merge setup_win.py into setup.py (once we can produce a functional Windows installer again, that is!)
-Finally, desktop files etc. shouldn't be installed under Windows.
+Also, we should merge setup_win.py into setup.py (once we can produce a functional Windows installer again, that is!) Finally, desktop files etc. shouldn't be installed under Windows. For simplification of setup.py, we should probably check out [python-distutils-extra](https://launchpad.net/python-distutils-extra) which might also allow us to drop tools/gourmet_distutils.py.
 * Code cleanup. 
  * Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk components as in [gourmet/gtk_extras/dialog_extras.py](../blob/master/gourmet/gtk_extras/dialog_extras.py), database backends, etc).
  * Also, there are still large portions of commented-out code where something already got replaced by something else, 
