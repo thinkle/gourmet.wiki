@@ -5,7 +5,7 @@ We'd kindly ask you to stick to a _one issue = one commit = one pull request_ po
 Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) and [Installation](Installation) wiki articles for starters.
 
 Currently, our most pressing issues are:
-* [Release a Windows version](https://github.com/thinkle/gourmet/issues/76). We're having problems with (py)Gtk and py2exe, so if you have some experience in that field or just want to give this a shot, go ahead!
+* [Release a Windows version](https://github.com/thinkle/gourmet/issues/76). We're having problems with (py)Gtk and py2exe, so if you have some experience in that field or just want to give this a shot, go ahead! There might be some evidence online that version 2.24 of the [PyGTK](http://www.pygtk.org/) all-in-one installer is more problematic in this context than 2.22.
 * Fix [issue #678](https://github.com/thinkle/gourmet/issues/678).
 * Enable MySQL support. See [issue #39](https://github.com/thinkle/gourmet/issues/39) and http://blog.henrygis.com/2011/02/setting-up-gourmet-recipe-manager-part.html
 * Clean up build chain: our use of setup.py is currently a bit chaotic. We invoke distutils the right way (i.e. subclassing distutils.core.Command etc. in tools/gourmet_distutils.py), but then, we're e.g. running intltool-merge on every invocation of setup.py. Better only exectute intltool-merge as part of a setup.py command l build_plugins (as is already the case for build_desktop).
