@@ -4,6 +4,8 @@ We'd kindly ask you to stick to a _one issue = one commit = one pull request_ po
 
 Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) and [Installation](Installation) wiki articles for starters.
 
+To get started, why not check out our list of [list of bugs tagged 'easy'](https://github.com/thinkle/gourmet/issues?labels=easy&page=1&state=open)?
+
 Currently, our most pressing issues are:
 * [Release a Windows version](https://github.com/thinkle/gourmet/issues/76).
 * Fix [issue #678](https://github.com/thinkle/gourmet/issues/678).
