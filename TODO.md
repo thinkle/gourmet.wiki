@@ -57,23 +57,3 @@ Proposed Tasks (Vaporware, etc.)
 2. Network based recipes database: you can share recipes with other users on your LAN (office, shared houses etc). (That's [issue #39](https://github.com/thinkle/gourmet/issues/39).)
  1. Maybe via [U1DB](http://launchpad.net/u1db/), in a similar fashion as data is (going to be) synced under Ubuntu?
 
-Completed Tasks
-===============
-1. Rework database backend [DONE!]. The functionality of rdatabase, sqlite\_db, and sql\_db should be reimplemented using SQLAlchemy. ''Tom has committed this to CVS -- we now use SQLAlchemy as our backend'' -- Tom
-
-2. **Define and implement a plug-in architecture**. This should be hashed out at [[Plugins]] before being implemented. Louis has started an experimental version of this, but we'll probably need to largely start over to do this in earnest. [DONE]
-
- 1. **Re-implement the timer as a plug-in**. This feature IMO does not get in user's way as much, so it's not as necessary to plug-in-afy it. However, it would be a good test of our plug-in architecture, as it require both a small change (adding a timer to the Tools menu) and a bigger change (so all plain-text times show up as "links" in the instructions and notes or a recipe card). [DONE]
-
- 2. **Set up framework for reimplementing exporters as plugins** [DONE]
- 3. **Set up framework for reimplementing importers as plugins** [DONE]
- 4. **Reimplement key editor as plugin** [DONE]
- 5. **Reimplement duplicate finder as plugin**[DONE]
-
-3. ** Use UIManager** Use UIManager for menus and toolbars -- this will make plugins much easier to implement and make the interface easier to redesign**
- 1. **Redesign Recindex to use UIManager** (Done for main interface in CVS) [DONE]
- 2. **Redesign recipe card to user UIManager** (Done)**
-   1. While at it, break down recipe card class into clearer, smaller classes [DONE]
-     1. class for recipe card display
-     2. mother-class for recipe editor
-     3. class for each notebook page of the recipe editor
