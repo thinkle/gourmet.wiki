@@ -19,8 +19,6 @@ Tasks in the middle of being done
  1. class names should be capitalized **[Done]**
  2. all module names should be not be capitalized. [DONE]
  3. Currently, there's a mixture of camelCaps and under\_scores used -- I would prefer we go to all under\_score method names for clarity's sake. [Done]
-4. Modernization
- 1. Migrate from (lib)glade to gtk.Builder, drop glade dependencies, depend on gtk+ >= 2.22 (eg in Debian/Ubuntu package). Work in Progress, see gtkbuilder branch [mostly done]
 
 Tasks That Definitely Should Be Done
 ====================================
