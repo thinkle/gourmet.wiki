@@ -53,8 +53,8 @@ Tasks that Probably Should Be Done
 Proposed Tasks (Vaporware, etc.)
 ================================
 
-1. Allow users to search recipes based on ingredients in a "pantry" (i.e. what can I make with what I have).
-2. Network based recipes database: you can share recipes with other users on your LAN (office, shared houses etc)
+1. Allow users to search recipes based on ingredients in a "pantry" (i.e. what can I make with what I have). (That's [issue #106](https://github.com/thinkle/gourmet/issues/106).)
+2. Network based recipes database: you can share recipes with other users on your LAN (office, shared houses etc). (That's [issue #39](https://github.com/thinkle/gourmet/issues/39).)
  1. Maybe via [U1DB](http://launchpad.net/u1db/), in a similar fashion as data is (going to be) synced under Ubuntu?
 
 Completed Tasks
