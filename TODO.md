@@ -19,6 +19,7 @@ Tasks in the middle of being done
  1. class names should be capitalized **[Done]**
  2. all module names should be not be capitalized. [DONE]
  3. Currently, there's a mixture of camelCaps and under\_scores used -- I would prefer we go to all under\_score method names for clarity's sake. [Done]
+ 4. Clean up files names which currently are a mixture of camelCaps and under\_scores, plus some rather obscure abbreviations.
 
 Tasks That Definitely Should Be Done
 ====================================
