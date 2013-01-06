@@ -33,7 +33,7 @@ Tasks That Definitely Should Be Done
  3. Remove old logo images, duplicates, obsolete plugins, etc.
  4. Use pyflakes or something similar for more cleanup.
 6. Modernization
- 1. Migrate to Python 3.
+ 1. Migrate to Python 3. (Make sure our requirements are available not only for Linux, but at least also for Windows).
  2. Migrate from PyGTK to [PyGObject](http://live.gnome.org/PyGObject) (with Introspection), and GTK+ 3 (and maybe plugins to [libpeas](http://live.gnome.org/Libpeas)). (Make sure there's a runtime available not only for Linux, but at least also for Windows).
 7. **Build a windows version** of the latest releases and come with a regular process whereby windows version will be released shortly after or with regular releases.
  1. Currently, py2exe is not working with PyGTK which is why there haven't been any Windows releases for wuite a while. I am currently looking into pyInstaller as an alternative to py2exe. On a positive sidenote, I was able to setup the toolchain described in [Windows Installation](Windows_Installation) under Linux with Wine, and to run Gourmet that way! pyInstaller is also said to work with Wine (as opposed to py2exe). Furthermore, NSIS can bei installed under Linux, so once i got pyInstaller to produce a standalone Gourmet.exe file, we might be able to produce complete Windows releases under Linux. --[ockham](https://github.com/ockham) 22:10, 29 December 2011 (UTC)
