@@ -5,22 +5,6 @@ Here is a list of tasks that need to be carried out for Gourmet. Several people 
 
 It would be nice if anyone working on any of these tasks added a note to the task to say they are doing so. Developers can then subscribe to this page and we can keep track of progress and prevent duplication of effort or working at cross-purposes wherever possible.
 
-Tasks in the middle of being done
-=================================
-
-1. **Move to plugin based system**
- 1. Reimplement all importers as plugins [Done]
- 2. Reimplement all exporters as plugins [Done]
- 3. Reimplement printers as plugins ([Printer Plugin Design](Printer_Plugin_Design))
-2. Reimplement thread management using simpler system (let GourmetFauxThreads die!)
- 1. threadManager.py has been created and a first test of the system using importers is underway [Done]
- 2. Next step: Migrating exporters to use the new threadManager [Partly done]
-3. **Code Cleanup.** Alas, Gourmet has a mixture of different python coding conventions. At a very minimum, all code should meet python guidelines, which is to say [Mostly done]
- 1. class names should be capitalized **[Done]**
- 2. all module names should be not be capitalized. [DONE]
- 3. Currently, there's a mixture of camelCaps and under\_scores used -- I would prefer we go to all under\_score method names for clarity's sake. [Done]
- 4. Clean up files names which currently are a mixture of camelCaps and under\_scores, plus some rather obscure abbreviations.
-
 Tasks That Definitely Should Be Done
 ====================================
 
@@ -29,7 +13,9 @@ Tasks That Definitely Should Be Done
  1. Eliminate large blocks of commented out code whose functionality has long been superseded with new code.
  2. Remove obsolete imports.
  3. Remove old logo images, duplicates, obsolete plugins, etc.
- 4. Use pyflakes or something similar for more cleanup.
+ 4. Use pylint, pyflakes or something similar for more cleanup.
+ 5. Try to stick to PEP-8 conventions.
+ 6. Clean up files names which currently are a mixture of camelCaps and under\_scores, plus some rather obscure abbreviations.
 3. Modernization
  1. Migrate to Python 3. (Make sure our requirements are available not only for Linux, but at least also for Windows).
  2. Migrate from PyGTK to [PyGObject](http://live.gnome.org/PyGObject) (with Introspection), and GTK+ 3 (and maybe plugins to [libpeas](http://live.gnome.org/Libpeas)). (Make sure there's a runtime available not only for Linux, but at least also for Windows).
