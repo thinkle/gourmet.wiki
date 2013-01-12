@@ -17,7 +17,11 @@ Tasks That Definitely Should Be Done
  5. Try to stick to PEP-8 conventions.
  6. Clean up files names which currently are a mixture of camelCaps and under\_scores, plus some rather obscure abbreviations.
 3. Modernization
- 1. Migrate to Python 3. (Make sure our requirements are available not only for Linux, but at least also for Windows).
+ 1. Migrate to Python 3. 
+    * Make sure our requirements are available not only for Linux, but at least also for Windows. Current state of some Windows dependecies:
+      * PyGTK: Currently only available for Python 2.6 and 2.7
+      * PyWin: Available also for Python 3.1 and 3.2.
+      * PIL: Available only for 2.6 and 2.7.
  2. Migrate from PyGTK to [PyGObject](http://live.gnome.org/PyGObject) (with Introspection), and GTK+ 3 (and maybe plugins to [libpeas](http://live.gnome.org/Libpeas)). (Make sure there's a runtime available not only for Linux, but at least also for Windows).
 4. **Build a windows version** of the latest releases and come with a regular process whereby windows version will be released shortly after or with regular releases.
  1. Currently, py2exe is not working with PyGTK which is why there haven't been any Windows releases for wuite a while. I am currently looking into pyInstaller as an alternative to py2exe. On a positive sidenote, I was able to setup the toolchain described in [Windows Installation](Windows_Installation) under Linux with Wine, and to run Gourmet that way! pyInstaller is also said to work with Wine (as opposed to py2exe). Furthermore, NSIS can be installed under Linux, so once we get pyInstaller to produce a standalone Gourmet.exe file, we might be able to produce complete Windows releases under Linux.
@@ -37,4 +41,3 @@ Proposed Tasks (Vaporware, etc.)
 1. Allow users to search recipes based on ingredients in a "pantry" (i.e. what can I make with what I have). (That's [issue #106](https://github.com/thinkle/gourmet/issues/106).)
 2. Network based recipes database: you can share recipes with other users on your LAN (office, shared houses etc). (That's [issue #39](https://github.com/thinkle/gourmet/issues/39).)
  1. Maybe via [U1DB](http://launchpad.net/u1db/), in a similar fashion as data is (going to be) synced under Ubuntu?
-
