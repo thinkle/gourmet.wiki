@@ -26,6 +26,7 @@ Currently, our most pressing issues are:
  * What about a download with e.g. a [Download for Ubuntu](https://wiki.ubuntu.com/SoftwareCenter/AppPromotion) button?
  * A "Star on GitHub" button (like http://docs.python-requests.org/en/latest/ has) would be nice.
  * Some way to donate would be also nice (PayPal, gittip.com, Flattr,...?)
+* Bug triaging. We have about (250 open issues)[https://github.com/thinkle/gourmet/issues], and some of them are a couple of years old and have already been fixed. Some help in tagging, commenting, and ideally closing bugs is very welcome! (Note that to close a bug, you should really be sure it's okay to do so because you have tested Gourmet to work under the same conditions the bug reporter did.)
 
 Make sure to also check out our [0.16 milestone](https://github.com/thinkle/gourmet/issues?labels=&milestone=1&page=1&state=open).
 
