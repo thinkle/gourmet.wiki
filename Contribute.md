@@ -22,7 +22,7 @@ Currently, our most pressing issues are:
 * We could also use some more documentation, both for users and for developers (i.e. by adding comments to the source code).
 * We'd like to turn our current [web page](http://thinkle.github.com/gourmet/) into an actual web _site_. To work on the web site, just fork our repo and check out the gh-pages branch.
  * It should retain most of the current visual elements (icon, color scheme, Lobster font)
- * but use [Jekyll](https://help.github.com/articles/using-jekyll-with-pages) to provide a news blog into which we'll then feed our old news items back from sourceforge times, and that we're going to use for future announcements (e.g. for releases).
+ * but use [Jekyll](https://help.github.com/articles/using-jekyll-with-pages) (or maybe the [Octopress](http://octopress.org/) framwork for Jekyll) to provide a news blog into which we'll then feed our old news items back from sourceforge times, and that we're going to use for future announcements (e.g. for releases).
  * What about a download with e.g. a [Download for Ubuntu](https://wiki.ubuntu.com/SoftwareCenter/AppPromotion) button?
  * A "Star on GitHub" button (like http://docs.python-requests.org/en/latest/ has) would be nice.
  * Some way to donate would be also nice (PayPal, gittip.com, Flattr,...?)
