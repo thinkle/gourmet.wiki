@@ -9,6 +9,7 @@ Tasks That Definitely Should Be Done
 ====================================
 
 1. **Improve Interface of Generic Webpage Importer** The generic webpage/plain text importer is AFAIK unique in the world of recipe programs, and IMO it's pretty amazingly useful. As much as programmer's want recipes to look like data, bloggers and web page writers are unlikely to adapt any one of the recipe XML formats or other structured data formats, so I think one of the best things Gourmet can do is to help users structure otherwise unstructured data. The current interface works, but it is not as nice as I would like it to be. If someone wants a unique, important design challenge, reworking this interface to make it as intuitive as possible would make this a killer feature. [Partly Done]
+    * A key ingredient to making this a killer is WYSIWYG; maybe we can use WebKit to display web pages, and select recipe elements in a fashion similar to Chrome's element inspector. We could also try to create a Chrome/Firefox/... add-on which does just that.
 2. Remove cruft
  1. Eliminate large blocks of commented out code whose functionality has long been superseded with new code.
  2. Remove obsolete imports.
