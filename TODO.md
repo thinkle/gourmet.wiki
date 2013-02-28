@@ -18,10 +18,7 @@ Tasks That Definitely Should Be Done
  5. Try to stick to PEP-8 conventions.
  6. Clean up files names which currently are a mixture of camelCaps and under\_scores, plus some rather obscure abbreviations.
 3. Modernization: see [issues with label modernization](https://github.com/thinkle/gourmet/issues?labels=modernization&page=1&state=open).
-4. **Build a windows version** of the latest releases and come with a regular process whereby windows version will be released shortly after or with regular releases.
- 1. Currently, py2exe is not working with PyGTK which is why there haven't been any Windows releases for wuite a while. I am currently looking into pyInstaller as an alternative to py2exe. On a positive sidenote, I was able to setup the toolchain described in [Windows Installation](Windows_Installation) under Linux with Wine, and to run Gourmet that way! pyInstaller is also said to work with Wine (as opposed to py2exe). Furthermore, NSIS can be installed under Linux, so once we get pyInstaller to produce a standalone Gourmet.exe file, we might be able to produce complete Windows releases under Linux.
- 2. As an alternative to NSIS, we might want to check out [WIX](http://wix.sf.net), which produces actual .msi installers that are able to do some nift things, as for example take care of upgrades etc.
-5. **Build a mac version** of the latest latest releases and come with a regular process whereby windows version will be released shortly after or with regular releases.
+4. **Build a mac version** of the latest latest releases and come with a regular process whereby windows version will be released shortly after or with regular releases.
 
 Tasks that Probably Should Be Done
 ==================================
