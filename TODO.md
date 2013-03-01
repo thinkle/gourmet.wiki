@@ -10,7 +10,7 @@ Tasks That Definitely Should Be Done
 
 1. **Improve Interface of Generic Webpage Importer** That's issue #700.
 2. Modernization: see [issues with label modernization](https://github.com/thinkle/gourmet/issues?labels=modernization&page=1&state=open).
-3. **Build a mac version** of the latest latest releases and come with a regular process whereby windows version will be released shortly after or with regular releases.
+3. **Build a mac version**: issue #704.
 
 Tasks that Probably Should Be Done
 ==================================
