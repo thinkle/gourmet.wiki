@@ -34,6 +34,6 @@ Currently, our most pressing issues are:
 
 Make sure to also check out our [0.16 milestone](https://github.com/thinkle/gourmet/issues?labels=&milestone=1&page=1&state=open).
 
-We also have a [TODO](TODO) list, but it's rather outdated and needs some cleanup itself. Every item on that list (and on the one above) should be turned into a bug report or feature request so that we don't duplicate task lists.
+More nifty ideas can be found via the [gsoc-idea label](https://github.com/thinkle/gourmet/issues?labels=gsoc-idea&page=1&state=open).
 
 Stay tuned for updates of this wiki page, as there's more to come!
