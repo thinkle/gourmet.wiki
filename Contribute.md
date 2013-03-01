@@ -9,6 +9,7 @@ To get started, why not check out our list of [list of bugs tagged 'easy'](https
 Currently, our most pressing issues are:
 * [Release a Windows version](https://github.com/thinkle/gourmet/issues/76). We should actually come up with a regular process whereby windows version will be released shortly after or with regular releases.
   * As an alternative to NSIS, we might want to check out [WIX](http://wix.sf.net), which produces actual .msi installers that are able to do some nift things, as for example take care of upgrades etc.
+* [Release a mac version](https://github.com/thinkle/gourmet/issues/704).
 * Clean up build chain. 
  * We need `python setup.py build_i18n -m` to produce `.mo` and `.gourmet-plugin` files during development that gourmet can locate.
  * We should merge setup_win.py into setup.py (once we can produce a functional Windows installer again, that is!)
