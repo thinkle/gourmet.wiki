@@ -15,7 +15,7 @@ Tasks That Definitely Should Be Done
 Tasks that Probably Should Be Done
 ==================================
 
-1. **Re-implement the shopping list as a plug-in**. This is the most obvious feature that gets in the way of users who don't want it, since things like "shopping list category" in the ingredient list are just confusing if you're not using the feature. [Sort of done -- we've removed categories from the standard interface which helps a lot]
+1. **Re-implement the shopping list as a plug-in**. This is issue #703.
 2. Get rid of hacks, see e.g. #701.
 
 Proposed Tasks (Vaporware, etc.)
