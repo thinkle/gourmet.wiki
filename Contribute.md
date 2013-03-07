@@ -11,7 +11,6 @@ Currently, our most pressing issues are:
   * As an alternative to NSIS, we might want to check out [WIX](http://wix.sf.net), which produces actual .msi installers that are able to do some nift things, as for example take care of upgrades etc.
 * [Release a mac version](https://github.com/thinkle/gourmet/issues/704).
 * Clean up build chain. 
- * We need `python setup.py build_i18n -m` to produce `.mo` and `.gourmet-plugin` files during development that gourmet can locate.
  * We should merge setup_win.py into setup.py (once we can produce a functional Windows installer again, that is!)
  * Plus, `.desktop` files etc. shouldn't be installed under Windows. At some later time, I'd like to tackle [issue #679](https://github.com/thinkle/gourmet/issues/679).
 * Code cleanup. 
