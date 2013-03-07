@@ -1,8 +1,8 @@
 =For Users=
 
-In Windows, all you need to do to run gourmet is to get the latest executable installer from [http://sourceforge.net/project/showfiles.php?group_id=108118 this SourceForge page], and install Gourmet, just like any other application. Make sure to get the "full_gtkglade" installer, unless you really know what you are doing. ''Please note that at present the Windows release is several releases behind the latest version. We are waiting for more Windows developers to help remedy this problem.''
+In Windows, all you need to do to run gourmet is to get the latest executable installer from [https://launchpad.net/gourmet/+download this Launchpad page], and install Gourmet, just like any other application. Make sure to get the "full_gtkglade" installer, unless you really know what you are doing. ''Please note that at present the Windows release is several releases behind the latest version. We are waiting for more Windows developers to help remedy this problem.''
 
-The latest windows installer (as of 2011-12-29) is: [https://sourceforge.net/projects/grecipe-manager/files/0.15.4/gourmet-0.15.4-alpha-full_gtkglade-2.12.9.exe/download 0.15.4-alpha]
+The latest windows installer (as of 2011-12-29) is: [https://launchpad.net/gourmet/main/0.15.4/+download/gourmet-0.15.4-alpha-full_gtkglade-2.12.9.exe 0.15.4-alpha]
 
 =For Developers=
 
@@ -44,12 +44,11 @@ To run Gourmet from source on Windows takes a bit of doing, since Windows does n
 
 ==Getting the Source==
 Now that you have all this set up, on your machine, you can run gourmet from source, right? The only thing that remains is to actually get the source! There are two main ways of doing that:
-* If you just want to use Gourmet, go to the [http://sourceforge.net/project/showfiles.php?group_id=108118 file releases] section on the SF project page, and download the source package (the one with .tar.gz extension), and extract to a directory of your choosing.
+* If you just want to use Gourmet, go to the [https://launchpad.net/gourmet/+download Launchpad download page], download a .tar.gz package of the version you'd like to try, and extract it to a directory of your choosing.
 * If you want to work on the code, you can pull the source directory from Git. We recommend [http://code.google.com/p/msysgit/downloads/list msysgit] as the windows Git client; it features both command-line tools (and a dedicated prompt called Git Bash) and a simple GUI.
 ** You might want to take a look at the [http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html official Git tutorial]
 ** Get the source on a command prompt (preferably the Git Bash) by typing 
-<pre>git clone git://grecipe-manager.git.sourceforge.net/gitroot/grecipe-manager/grecipe-manager</pre> (for read-only access)
-<pre>git clone ssh://<user_name>@grecipe-manager.git.sourceforge.net/gitroot/grecipe-manager/grecipe-manager</pre> (if you have read/write access; replace <user_name> with your SourceForge user name)
+<pre>git clone https://github.com/thinkle/gourmet.git</pre>
 ** Alternatively, you might want to read the next section on Development tools to find out about more convenient ways to develop under Windows.
 
 ==Development tools==
