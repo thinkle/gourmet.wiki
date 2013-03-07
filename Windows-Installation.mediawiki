@@ -45,9 +45,9 @@ To run Gourmet from source on Windows takes a bit of doing, since Windows does n
 ==Getting the Source==
 Now that you have all this set up, on your machine, you can run gourmet from source, right? The only thing that remains is to actually get the source! There are two main ways of doing that:
 * If you just want to use Gourmet, go to the [https://launchpad.net/gourmet/+download Launchpad download page], download a .tar.gz package of the version you'd like to try, and extract it to a directory of your choosing.
-* If you want to work on the code, you can pull the source directory from Git. We recommend [http://code.google.com/p/msysgit/downloads/list msysgit] as the windows Git client; it features both command-line tools (and a dedicated prompt called Git Bash) and a simple GUI.
-** You might want to take a look at the [http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html official Git tutorial]
-** Get the source on a command prompt (preferably the Git Bash) by typing 
+* If you want to work on the code, you can pull the source directory from Git. We recommend [http://windows.github.com/ GitHub for Windows] as the windows Git client; it features both command-line tools (and a dedicated prompt called Git Shell) and a nifty GUI.
+** You might want to take a look at the [http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html official Git tutorial], or [http://help.github.com/ GitHub Help pages].
+** Get the source on a command prompt (preferably Git Shell) by typing 
 <pre>git clone https://github.com/thinkle/gourmet.git</pre>
 ** Alternatively, you might want to read the next section on Development tools to find out about more convenient ways to develop under Windows.
 
