@@ -29,6 +29,10 @@ To run Gourmet from source on Windows takes a bit of doing, since Windows does n
 <pre>python setup.py install</pre>
 * [elib.intl](http://github.com/dieterv/elib.intl/)
  * This python module is required for translation of all strings to work under Windows. On the website, click on the little "ZIP" (or just click [here](http://github.com/dieterv/elib.intl/zipball/master)) button to download a zipped archive containing the module. Unzip it, and install it like SQLAlchemy.
+* [setuptools](https://pypi.python.org/pypi/setuptools#files)
+ * The only purpose you need setuptools for is installation of python-distutils-extra. Make sure to get the latest Windows installer (*.exe) for your python version.
+* [python-distutils-extra](https://launchpad.net/python-distutils-extra/)
+ * These are required for setup, particularly for comfortable building of localization files. Get the latest version (.tar.gz file, big green button on the right hand side of that web page), unzip, and install like SQLAlchemy.
 
 ### Optional:
 
