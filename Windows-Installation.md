@@ -46,6 +46,8 @@ To run Gourmet from source on Windows takes a bit of doing, since Windows does n
  * Both PyEnchant and PyGTKSpell are needed for the spell checking plugin. Unfortunately, windows binaries for PyGTKSpell don't seem to be available at the time of this writing.
 * [Perl](http://strawberryperl.com/)
  * You need Perl in order to be able to run intltool.
+* [Beautiful Soup 3](http://www.crummy.com/software/BeautifulSoup/#Download)
+ * Beautiful Soup is required for the web importer plugin. Get the latest version from the 3.x series, unzip, and install like SQLAlchemy.
 * [Metakit](http://www.equi4.com/metakit.html)
  * This is the old database backend for gourmet. New versions will need to compile this in if they want to provide upgrade support for old versions of Gourmet. (Otherwise, the installer should probably present a warning telling users to export recipes before updating or something like that.) You want to download both metakit.py, as well as Mk4py.dll.gz. (You can find them in the [download directory](http://www.equi4.com/pub/mk/).) Unzip Mk4py.dll.gz to extract the DLL file, then place both of these files into C:\Python27\Lib\site-packages (where C:\Python27 is the default python installation directory. If you installed python somewhere else, use your python install directory.)
 
