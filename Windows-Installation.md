@@ -1,7 +1,7 @@
 For Users
 =========
 
-In Windows, all you need to do to run gourmet is to get the latest executable installer from this [Launchpad page](https://launchpad.net/gourmet/+download), and install Gourmet, just like any other application. Make sure to get the "full_gtkglade" installer, unless you really know what you are doing. **Please note that at present the Windows release is several releases behind the latest version. We are waiting for more Windows developers to help remedy this problem.**
+In Windows, all you need to do to run gourmet is to get the latest executable installer from this [Launchpad page](https://launchpad.net/gourmet/+download), and install Gourmet, just like any other application. Make sure to get the "full_gtkglade" installer, unless you really know what you are doing. **Please note that at present the Windows release is several releases behind the latest version. We are working on [issue #76](../issues/76) and hope to soon release version 0.16.1 to solve this problem.**
 
 The latest windows installer (as of 2011-12-29) is: [0.15.4-alpha](https://launchpad.net/gourmet/main/0.15.4/+download/gourmet-0.15.4-alpha-full_gtkglade-2.12.9.exe)
 
