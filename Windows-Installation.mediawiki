@@ -62,18 +62,17 @@ If you want to work from within an IDE, you might want to use [http://www.eclips
 
 Wit EGit installed, go to File > Import... > Git > Git repository and enter either of the URIs found in section [[#Getting the Source|Getting the Source]], depending on your privileges. The rest of the importing process should be fairly intuitive. For pulling updates and pushing commits, use a git prompt as EGit does not natively support these operations at the stage of this writing (2009-12-21).
 
-==Installing and Running Gourmet==
+==Running Gourmet==
 Now that you got the source too, how do you run gourmet? For once, this is pretty simple.
-* First, let us setup gourmet properly. Open up an Administrator command prompt, go to the directory where you put the gourmet source tree, and type
-<pre>C:\Python27\python.exe setup.py install</pre>
-** While Windows XP users will just need to use the regular command prompt, users of Windows Vista, 7, and later versions need to right-click on the command prompt and select "Run as Administrator". Otherwise, any actions you take from that prompt and that would normally create or change files on your harddisk are "sandboxed" and only operated on in a subdirectory of your user dir (<user>\AppData\Local\VirtualStore) - in particular, you wouldn't find the files that the installation script creates in the location they should go to.
-* Now, gourmet is installed properly, and you can, in the same command prompt, type
-<pre>C:\Python27\python.exe C:\Python27\gourmet\gourmet</pre>
-: where you of course make sure to replace "C:\Python27" with the path where you installed python.
+* First, let us setup Gourmet properly. Open up an Administrator command prompt, go to the directory where you put the gourmet source tree, and type
+<pre>python setup.py build_i18n -m</pre>
+** While Windows XP users will just need to use the regular command prompt, users of Windows Vista, 7, and later versions need to right-click on the command prompt and select "Run as Administrator". Otherwise, Windows' User Access Control (UAC) system will "sandbox" any actions you take from that prompt. This means that if you try to create or change files on your harddisk, Windows will create copies of them in a subdirectory of your user dir (<user>\AppData\Local\VirtualStore) to operate on instead -- in particular, you wouldn't find the files that the installation script creates in the location they should go to.
+* Now, gourmet is set up properly, and you can type
+<pre>python bin/gourmet</pre>
 ** You can do this from a normal (non-admin) prompt - files that are created and/or changed by Gourmet while you're running it should be associated with you as a user anyway and therefore go to <user>\AppData\Roaming\Gourmet, by default.
 This last command should start Gourmet, and you are in business!
 
-Note: If you make a change in the source, (say, to fix a bug), you have to run "setup.py install" again to propagate the change, before running Gourmet. Otherwise you will not see the results.
+Note: If you make a change to translation files or plugins, (say, to fix a bug), you have to run "python setup.py build_i18n -m" again to propagate the change, before running Gourmet. Otherwise you will not see the results.
 
 ==Freezing the Executable==
 
