@@ -57,11 +57,12 @@ Now that you have all this set up, on your machine, you can run gourmet from sou
 
 Development tools
 =================
-If you want to work from within an IDE, you might want to use [Eclipse](http://www.eclipse.org) with three useful plugins, which you install by entering their download locations into Eclipse's Help > Install new Software... dialog:
+If you want to work from within an IDE, you might want to use [Eclipse](http://www.eclipse.org) with some useful plugins, which you install by entering their download locations into Eclipse's Help > Install new Software... dialog:
+
+* EGit and GitHub Mylyn Connector
+ * are for working with Git repositories, and GitHub issues integration into Eclipse, see http://eclipse.github.com; download locations: http://download.eclipse.org/egit/updates and http://download.eclipse.org/egit/github/updates
 * PyDev
  * is for Python development; its download location is http://pydev.org/updates
-* EGit
- * is for working with Git repositories; download location: http://www.jgit.org/updates/
 * EclipseNSIS
  * if you want to produce a windows installer package; download location: http://eclipsensis.sourceforge.net/update
 
