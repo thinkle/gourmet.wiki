@@ -72,7 +72,7 @@ If you want to work from within an IDE, you might want to use [Eclipse](http://w
 * EclipseNSIS
  * if you want to produce a windows installer package; download location: http://eclipsensis.sourceforge.net/update
 
-Wit EGit installed, go to File > Import... > Git > Git repository and enter either of the URIs found in the "Getting the Source" section, depending on your privileges. The rest of the importing process should be fairly intuitive. For pulling updates and pushing commits, use a git prompt as EGit does not natively support these operations at the stage of this writing (2009-12-21).
+Wit EGit installed, go to File > Import... > Git > Git repository and enter either of the URIs found in the "Getting the Source" section, depending on your privileges. The rest of the importing process should be fairly intuitive.
 
 Running Gourmet
 ===============
