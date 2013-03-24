@@ -1,19 +1,56 @@
 To create the fink package, you need to create a gourmet.info file containing the following:
-<pre>Package: gourmet
-Version: 0.13.6
+<pre>
+Package: gourmet
+Version: 0.14.9
 Revision: 1
-Source: mirror:sourceforge:grecipe-manager/%n-%v.tar.gz
-Maintainer: Tom Hinkle <thomas_hinkle@sf.net>
-HomePage: http://grecipe-manager.sf.net
+Description: Recipe manager
 License: GPL
-Description: Recipe organizer and shopping list generator
-Depends: pygtk2-gtk-py24,pygobject2-py24,  pil-py24, pysqlite2-py24, reportlab-py24
-Source-MD5: 19d2b14049fe54fe4d8e55293f77fdb4
-CompileScript: echo no compiling necessary - installing to %i
-InstallScript: <<
-python2.4 setup.py install --root=%i --prefix=
-<<</pre>
-If you're on a mac, be careful copying the above, as fink will complain about mac style linebreaks (which is what copied by default from my browser when I copied similar lines from a tutorial).
+Homepage: http://grecipe-manager.sourceforge.net
+Maintainer: Monic Polynomial <monipol@users.sourceforge.net>
+
+Source: mirror:sourceforge:grecipe-manager/%n-%v.tar.gz
+Source-MD5: fdc42744eac1d89fe8b9000998653e8d
+
+BuildDepends: <<
+  fink (>= 0.28.0),
+  python26
+<<
+
+Depends: <<
+  gnome-icon-theme,
+  gnome-python2-desktop-py26,
+  gnome-python2-extras-gtkspell-py26,
+  pil-py26,
+  pygobject2-py26,
+  pygtk2-gtk-py26,
+  pysqlite2-py26,
+  reportlab-py26,
+  sqlalchemy-py26
+<<
+
+CompileScript: %p/bin/python2.6 setup.py build
+InstallScript: %p/bin/python2.6 setup.py install --root %d
+
+DocFiles: CHANGES ChangeLog FAQ MANIFEST PKG-INFO README TESTS TODO
+
+DescDetail: <<
+Gourmet Recipe Manager is a simple but powerful recipe-managing application.
+
+Gourmet allows you to collect, search and organize your recipes, and to
+automatically generate shopping lists from your collection. The latest version
+also allows you to calculate nutritional information for your recipes using the
+USDA food database (or entering custom information by hand). 
+
+Gourmet's features include:
+
+* Simple searching and sorting
+* Clear, Attractive display of recipes and nutritional information
+* Easy recipe editing
+* Import and export from various formats
+* A shopping list creator and organizer
+<<
+</pre>
+(Taken from https://sourceforge.net/tracker/?func=detail&atid=414256&aid=2805765&group_id=17203 -- this is obviously outdated as it is for version 0.14.9.) If you're on a mac, be careful copying the above, as fink will complain about mac style linebreaks (which is what copied by default from my browser when I copied similar lines from a tutorial).
 
 You then want to save that file into the following location:<br>
 /sw/fink/dists/local/main/finkinfo/gourmet.info
@@ -30,7 +67,7 @@ $</pre>
 Now you can install gourmet and run it to make sure it worked!
 <pre>$ fink install gourmet
 ...
-Setting up gourmet (0.13.6-1) ...
+Setting up gourmet (0.14.9-1) ...
 $ gourmet
 Loading  gnomeprint  failed: trying  win
 Loading  win  failed: trying  lpr
