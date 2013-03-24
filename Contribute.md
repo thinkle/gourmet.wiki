@@ -1,6 +1,12 @@
-If you'd like to contribute, it's best to follow established GitHub practices by forking the repository, picking an [issue](https://github.com/thinkle/gourmet/issues) to work on, posting a little comment expressing your intent to make sure nobody else is already working on it, hacking on the code, and when ready, pushing to your forked repo, and filing a pull request.
+If you'd like to contribute, it's best to follow established GitHub practices by
 
-We'd kindly ask you to stick to a _one issue = one commit = one pull request_ policy whenever possible, with an expressive commit message mentioning the issue it's supposed to fix on the last line (like so: "Fixes #123."). (That way, the corresponding issue gets fixed automatically when merging the commit.)
+1. forking the repository
+2. picking an [issue](https://github.com/thinkle/gourmet/issues) to work on
+3. posting a little comment expressing your intent to make sure nobody else is already working on it
+4. hacking the code, and when ready
+5. pushing to your forked repo, and filing a pull request.
+
+You're also welcome to join our [Gourmet team on Launchpad](https://launchpad.net/~gourmet) and particularly to subscribe to our mailing list there. that w We'd kindly ask you to stick to a *one issue = one commit = one pull request* policy whenever possible, with an expressive commit message mentioning the issue it's supposed to fix on the last line (like so: "Fixes #123."). (That way, the corresponding issue gets closed automatically when merging the commit.)
 
 Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) and [Installation](Installation) wiki articles for starters.
 
