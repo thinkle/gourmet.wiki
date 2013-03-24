@@ -1,6 +1,6 @@
 If you'd like to contribute, it's best to follow established GitHub practices by
 
-1. forking the repository
+1. [forking](https://github.com/thinkle/gourmet/fork) the repository
 2. picking an [issue](https://github.com/thinkle/gourmet/issues) to work on
 3. posting a little comment expressing your intent to make sure nobody else is already working on it
 4. hacking the code, and when ready
