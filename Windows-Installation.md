@@ -61,19 +61,6 @@ Now that you have all this set up, on your machine, you can run gourmet from sou
 <pre>git clone https://github.com/thinkle/gourmet.git</pre>
  * Alternatively, you might want to read the next section on Development tools to find out about more convenient ways to develop under Windows.
 
-Development tools
-=================
-If you want to work from within an IDE, you might want to use [Eclipse](http://www.eclipse.org) with some useful plugins, which you install by entering their download locations into Eclipse's Help > Install new Software... dialog:
-
-* EGit and GitHub Mylyn Connector
- * are for working with Git repositories, and GitHub issues integration into Eclipse, see http://eclipse.github.com; download locations: http://download.eclipse.org/egit/updates and http://download.eclipse.org/egit/github/updates
-* PyDev
- * is for Python development; its download location is http://pydev.org/updates
-* EclipseNSIS
- * if you want to produce a windows installer package; download location: http://eclipsensis.sourceforge.net/update
-
-Wit EGit installed, go to File > Import... > Git > Git repository and enter either of the URIs found in the "Getting the Source" section, depending on your privileges. The rest of the importing process should be fairly intuitive.
-
 Running Gourmet
 ===============
 Now that you got the source too, how do you run gourmet? For once, this is pretty simple.
