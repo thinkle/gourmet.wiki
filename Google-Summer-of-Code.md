@@ -1,4 +1,4 @@
-**Note: we're currently in applying as a mentoring organization for Google Summer of Code 2013, so currently, the following this still hypothetical, until we're either accepted or rejected.**
+**Note: we're currently applying as a mentoring organization for Google Summer of Code 2013, so currently, the following this still hypothetical, until we're either accepted or rejected.**
 
 Welcome!
 ========
