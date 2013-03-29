@@ -37,19 +37,19 @@ If you don't have all of the dependencies installed, you will get an error that 
     (Reading database ... 39142 files and directories currently installed.)
     Unpacking gourmet (from gourmet_0.13.6-1_darwin-i386.deb) ...
     dpkg: dependency problems prevent configuration of gourmet:
-     gourmet depends on reportlab-py24; however:
-      Package reportlab-py24 is not installed.
+     gourmet depends on reportlab-py27; however:
+      Package reportlab-py27 is not installed.
     /sw/bin/dpkg: error processing gourmet (--install):
      dependency problems - leaving unconfigured
     Errors were encountered while processing:
      gourmet
 
-As you might guess, you can fix this error by installing the package it's complaining it doesn't have -- in this case, reportlab-py24. We can do this using one of the following (if apt-get fails, fink may work):
+As you might guess, you can fix this error by installing the package it's complaining it doesn't have -- in this case, reportlab-py27. We can do this using one of the following (if apt-get fails, fink may work):
 
-    $ apt-get install reportlab-py24
+    $ apt-get install reportlab-py27
 or
 
-    $ fink install reportlab-py24
+    $ fink install reportlab-py27
 
 Repeat as necessary until you have all of the necessary packages installed, including Gourmet!
 
@@ -85,4 +85,4 @@ For the PDF export/printing plugin to work, you will then need to also build pyp
 
 You should then be able to launch gourmet by running
 
-    /opt/local/Library/Frameworks/Python.framework/Versions/2.5/bin/gourmet
+    /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/gourmet
