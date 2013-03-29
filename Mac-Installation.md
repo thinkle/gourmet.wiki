@@ -56,3 +56,33 @@ Repeat as necessary until you have all of the necessary packages installed, incl
 To run Gourmet, you will need to type gourmet from the terminal:
 
     $ gourmet
+
+Using MacPorts
+==============
+
+The following *untested* instructions are based on the outdated Portfile submission found at http://trac.macports.org/ticket/25698. 
+
+To build gourmet from source, you can install the required dependencies by running
+
+    sudo port install python27 py27-gtk py27-sqlalchemy py27-pil intltool py27-reportlab py27-gtkspell py27-gst-python py27-beautifulsoup
+
+You need to install python-distutils-extra manually, as there currently isn't any MacPorts package for it. To do that, install setuptools first,
+
+    sudo port install py27-setuptools
+
+Then, get [python-distutils-extra](https://launchpad.net/python-distutils-extra/) (.tar.gz file, big green button on the right hand side of that web page), unzip, and run
+
+    sudo /opt/local/bin/python setup.py install
+
+Then, for proper translation, get [elib.intl](http://github.com/dieterv/elib.intl/zipball/master), unzip it, `cd` to its directory, and install it by running
+
+    sudo /opt/local/bin/python setup.py install
+
+For the PDF export/printing plugin to work, you will then need to also build pypoppler from source (see  [here](https://trac.macports.org/ticket/33161)). Then, get gourmet's source, `cd` to its directory, and run
+
+    sudo /opt/local/bin/python setup.py install
+    sudo ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/share/gourmet/ gourmet
+
+You should then be able to launch gourmet by running
+
+    /opt/local/Library/Frameworks/Python.framework/Versions/2.5/bin/gourmet
