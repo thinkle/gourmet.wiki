@@ -2,6 +2,10 @@ Welcome!
 ========
 If you're a student interested in participating in this year's Google Summer of Code by contributing code to Gourmet Recipe Manager, great! Our GSoC ideas list is found by filtering our issues tracker by the [*gsoc-idea* label](https://github.com/thinkle/gourmet/issues?labels=gsoc-idea&state=open). If you want to add an idea, just file a new issue and tag it with that label (make sure to search the issue tracker first to make sure you're not posting a duplicate of an existing issue -- in such a case, tag the existing issue instead).
 
+Mentors
+=======
+Due to the rather small size of the Gourmet team, and given that this is the first time Gourmet is taking part in GSoC, we'll be only able to accept *one* student. No matter which project this student will be working on, he/she will be mentored by the two active Gourmet developers, @ockham and @thinkle, with one acting as the main mentor and the other one as backup.
+
 Getting started
 ===============
 For a general introduction on how to get started with Gourmet development, please read our [Contribute](Contribute) wiki page. As you can see from our [README.md](https://github.com/thinkle/gourmet#readme), Gourmet is written in Python and mostly relies on PyGTK and SQLAlchemy, as well as a couple of other dependencies, so some familiarity with at least some of these components is desirable. This might of course vary a bit depending on the particular project you'd like to implement -- again, see our ideas list (and, when adding new ideas, make sure you mention the requirements).
