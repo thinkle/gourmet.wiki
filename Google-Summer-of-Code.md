@@ -1,6 +1,8 @@
+**Note: we're currently in applying as a mentoring organization for Google Summer of Code 2013, so currently, the following this still hypothetical, until we're either accepted or rejected.**
+
 Welcome!
 ========
-If you're a student interested in participating in this year's Google Summer of Code by contributing code to Gourmet Recipe Manager, great! Our GSoC ideas list is found by filtering our issues tracker by the [*gsoc-idea* label](https://github.com/thinkle/gourmet/issues?labels=gsoc-idea&state=open). If you want to add an idea, just file a new issue and tag it with that label (make sure to search the issue tracker first to make sure you're not posting a duplicate of an existing issue -- in such a case, tag the existing issue instead).
+If you're a student interested in participating in this year's Google Summer of Code by contributing code to Gourmet Recipe Manager, great! You can find our GSoC ideas list by filtering our issues tracker by the [*gsoc-idea* label](https://github.com/thinkle/gourmet/issues?labels=gsoc-idea&state=open). If you want to add an idea, just file a new issue and tag it with that label (make sure to search the issue tracker first to make sure you're not posting a duplicate of an existing issue -- in such a case, tag the existing issue instead).
 
 Mentors
 =======
