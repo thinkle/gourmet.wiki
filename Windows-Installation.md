@@ -26,7 +26,9 @@ To run Gourmet from source on Windows takes a bit of doing, since Windows does n
  * This allows image processing by python. Get the latest windows package, make sure you get one for your python version.
 * [SQLAlchemy](http://www.sqlalchemy.org/download.html)
  * This is the database backend Gourmet has been using since version 0.14.0. Download the latest .tar.gz file and unzip it. Open a command prompt (on Windows Vista and later: with administrator privileges, i.e. by right-clicking on the command prompt icon and picking "Run as Administrator"). Change into the SQLAlchemy directory and run
-<pre>python setup.py install</pre>
+```
+python setup.py install
+```
 * [elib.intl](http://github.com/dieterv/elib.intl/)
  * This python module is required for translation of all strings to work under Windows. On the website, click on the little "ZIP" (or just click [here](http://github.com/dieterv/elib.intl/zipball/master)) button to download a zipped archive containing the module. Unzip it, and install it like SQLAlchemy.
 * [setuptools](https://pypi.python.org/pypi/setuptools#files)
@@ -58,17 +60,23 @@ Now that you have all this set up, on your machine, you can run gourmet from sou
 * If you want to work on the code, you can pull the source directory from Git. We recommend [GitHub for Windows](http://windows.github.com/) as the windows Git client; it features both command-line tools (and a dedicated prompt called Git Shell) and a nifty GUI.
  * You might want to take a look at the [official Git tutorial](http://www.kernel.org/pub/software/scm/git/docs/gittutorial.html), or [GitHub Help pages](http://help.github.com/).
  * Get the source on a command prompt (preferably Git Shell) by typing 
-<pre>git clone https://github.com/thinkle/gourmet.git</pre>
+```
+git clone https://github.com/thinkle/gourmet.git
+```
  * Alternatively, you might want to read the next section on Development tools to find out about more convenient ways to develop under Windows.
 
 Running Gourmet
 ===============
 Now that you got the source too, how do you run gourmet? For once, this is pretty simple.
 * First, let us setup Gourmet properly. Open up an Administrator command prompt, go to the directory where you put the gourmet source tree, and type
-<pre>python setup.py build_i18n -m</pre>
+```
+python setup.py build_i18n -m
+```
  * While Windows XP users will just need to use the regular command prompt, users of Windows Vista, 7, and later versions need to right-click on the command prompt and select "Run as Administrator". Otherwise, Windows' User Access Control (UAC) system will "sandbox" any actions you take from that prompt. This means that if you try to create or change files on your harddisk, Windows will create copies of them in a subdirectory of your user dir (<user>\AppData\Local\VirtualStore) to operate on instead -- in particular, you wouldn't find the files that the installation script creates in the location they should go to.
 * Now, gourmet is set up properly, and you can type
-<pre>python bin/gourmet</pre>
+```
+python bin/gourmet
+```
  * You can do this from a normal (non-admin) prompt - files that are created and/or changed by Gourmet while you're running it should be associated with you as a user anyway and therefore go to <user>\AppData\Roaming\Gourmet, by default.
 This last command should start Gourmet, and you are in business!
 
@@ -79,7 +87,9 @@ Freezing the Executable
 This step is optional - only if you want to freeze the source into an executable file. You would ordinarily not have any reason to do this if you already have gourmet running from source. Only if you are one of the people who is helping us make Windows distribution packages (or if you want to make your own executable because you are paranoid and do not trust other people's executables), would you ever care about this step. If you are still with me, well, read on.
 * We use py2exe to freeze the executable from source. So get the latest [py2exe](http://www.py2exe.org/) package, and install it.
 * Open up a command prompt, go to the directory where you have the Gourmet source, and type
-<pre>C:\Python27\python.exe setup_win.py py2exe</pre>
+```
+python setup_win.py py2exe
+```
 * That will create a set of executables and the associated libraries in the "C:\Python27\dist" directory by default. If that directory is for some reason unsatisfactory for you, you will have to edit setup2.py and change it.
 * Our script creates two executables - one for "debug" purposes, which shows the console where diagnostic messages can be printed, and one without. Both of these executables will also write any console output to a log file.
 Congratulations, you now have frozen your very own Gourmet executables. Now, why did you do that? Might it be because you also want to create your own installer package? If so, read on to the next step.
@@ -91,12 +101,16 @@ This step is also completely optional - only if you want to create an installer 
 * Remember that GTK/Glade package you downloaded and installed back in the "Required Packages" section? Well, if you want to create an installer with GTK/Glade bundled in, you will now place that installer into the same directory as the NSIS script, so that it can be bundled.
 * Now, open up HM NIS Edit, and from within that, open up our NSIS script, which is currently called "gourmet-installer-script-2.nsi" and is located in the "windows" subdirectory of the Gourmet source tree.
 * First, you may want to edit the version number. Unfortunately, NSIS cannot automatically pull the version number out of source, it has to be input manually. The version is defined close to the top, on a line that looks like:
-<pre>!define GOURMET_VERSION "0.15.3-2alpha2"</pre>
+```
+!define GOURMET_VERSION "0.15.3-2alpha2"
+```
 : Change that to whatever version it is that you are running.
 * If you did not install Gourmet into "C:\Python27", you will have to do some more editing of this file, because the script assumes that python is in "C:\Python27". Specifically, you want to scroll down to the section that is called "Gourmet Install Section", and replace every instance of "C:\Python27" with your python install directory.
 * Additionally, the script assumes that the executables that you have frozen are in "C:\Python27\dist". If they are not, that is something you will have to edit, as well. This is also located in the "Gourmet Install Section".
 * If you want to make one with GTK/Glade integrated, then you will uncomment the line (close to the top) that looks like:
-<pre>!define WITH_GTK</pre>
+```
+!define WITH_GTK
+```
 : If you want to make one without GTK/Glade, then you will comment it out. (You comment stuff out with a semicolon.) If you want to make these two different installers, you have to compile once with that line commented, and once uncommented. Unfortunately, there is no other way about it.
 * Now, you are ready to compile the executable. Just press the "compile script" button in the toolbar, or use the keyboard shortcut "Ctrl-F9".
 
