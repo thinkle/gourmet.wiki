@@ -88,7 +88,7 @@ This step is optional - only if you want to freeze the source into an executable
 * We use py2exe to freeze the executable from source. So get the latest [py2exe](http://www.py2exe.org/) package, and install it.
 * Open up a command prompt, go to the directory where you have the Gourmet source, and type
 ```
-python setup_win.py py2exe
+python setup.py py2exe
 ```
 * That will create a set of executables and the associated libraries in the "C:\Python27\dist" directory by default. If that directory is for some reason unsatisfactory for you, you will have to edit setup2.py and change it.
 * Our script creates two executables - one for "debug" purposes, which shows the console where diagnostic messages can be printed, and one without. Both of these executables will also write any console output to a log file.
