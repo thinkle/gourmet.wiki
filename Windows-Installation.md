@@ -12,46 +12,8 @@ With most developers primarily on Linux, the Gourmet project is currently unders
 
 Required Packages
 -----------------
-To run Gourmet from source on Windows takes a bit of doing, since Windows does not come with a lot of development tools by default. So first, you will need to download and install a few open-source development packages. Most of them are just usual *.msi or *.exe installers which should be easy to install; in the more complicated cases, installation instructions are given below. Also note that those packages are in unix-style zip formats (.gz, .tar.gz), and may not be supported by WinZip. If you are having trouble extracting/decompressing those, get [7-Zip](http://sourceforge.net/projects/sevenzip/) - an excellent open source compression utility that supports multiple formats.
 
-### Required:
-
-* [Python](http://www.python.org/)
- * Version 2.7 is good. Earlier versions will likely work. Python 3 will not work.
-* [PyGTK all-in-one installer](http://ftp.gnome.org/pub/GNOME/binaries/win32/pygtk/)
- * This all-in-one installer includes the GTK runtime, PyGTK, PyGObject, and PyCairo (which you have to select all for installation), among other things (like "Language Tools", including intltool, which is required for regenerating localization). Make sure to get the installer for the latest GTK version of the 2.24.* series, and of course for your python version.
-* [PyWin32](http://starship.python.net/crew/mhammond/win32/Downloads.html)
- * Python Win32 Extensions. Download the latest installer for your python version.
-* [Python Imaging Library (PIL)](http://www.pythonware.com/products/pil/index.htm)
- * This allows image processing by python. Get the latest windows package, make sure you get one for your python version.
-* [SQLAlchemy](http://www.sqlalchemy.org/download.html)
- * This is the database backend Gourmet has been using since version 0.14.0. Download the latest .tar.gz file and unzip it. Open a command prompt (on Windows Vista and later: with administrator privileges, i.e. by right-clicking on the command prompt icon and picking "Run as Administrator"). Change into the SQLAlchemy directory and run
-```
-python setup.py install
-```
-* [elib.intl](http://github.com/dieterv/elib.intl/)
- * This python module is required for translation of all strings to work under Windows. On the website, click on the little "ZIP" (or just click [here](http://github.com/dieterv/elib.intl/zipball/master)) button to download a zipped archive containing the module. Unzip it, and install it like SQLAlchemy.
-* [setuptools](https://pypi.python.org/pypi/setuptools#files)
- * The only purpose you need setuptools for is installation of python-distutils-extra. Make sure to get the latest Windows installer (*.exe) for your python version.
-* [python-distutils-extra](https://launchpad.net/python-distutils-extra/)
- * These are required for setup, particularly for comfortable building of localization files. Get the latest version (.tar.gz file, big green button on the right hand side of that web page), unzip, and install like SQLAlchemy.
-
-### Optional:
-
-* [PyRTF](http://sourceforge.net/projects/pyrtf/)
- * This is to support RTF (rich text format) export by Gourmet. Get the latest version. Download the source package (in tar.gz format), extract, and follow instructions to install.
-* [Reportlab](http://www.reportlab.org/)
- * This allows PDF output from python, which is also used for printing on Windows. Installation works the same way as for SQLAlchemy (see above). 
-* [IPython](http://ipython.org/download.html)
- * IPython is needed for the Interactive Python Console plugin. Get the binary Windows installer for Python 2.
-* [PyEnchant](http://pypi.python.org/packages/any/p/pyenchant/) and PyGTKSpell
- * Both PyEnchant and PyGTKSpell are needed for the spell checking plugin. Unfortunately, windows binaries for PyGTKSpell don't seem to be available at the time of this writing.
-* [Perl](http://strawberryperl.com/)
- * You need Perl in order to be able to run intltool.
-* [Beautiful Soup 3](http://www.crummy.com/software/BeautifulSoup/#Download)
- * Beautiful Soup is required for the web importer plugin. Get the latest version from the 3.x series, unzip, and install like SQLAlchemy.
-* [Metakit](http://www.equi4.com/metakit.html)
- * This is the old database backend for gourmet. New versions will need to compile this in if they want to provide upgrade support for old versions of Gourmet. (Otherwise, the installer should probably present a warning telling users to export recipes before updating or something like that.) You want to download both metakit.py, as well as Mk4py.dll.gz. (You can find them in the [download directory](http://www.equi4.com/pub/mk/).) Unzip Mk4py.dll.gz to extract the DLL file, then place both of these files into C:\Python27\Lib\site-packages (where C:\Python27 is the default python installation directory. If you installed python somewhere else, use your python install directory.)
+See [INSTALL.md](../blob/master/INSTALL.md).
 
 Getting the Source
 ==================
