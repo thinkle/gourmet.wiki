@@ -2,10 +2,9 @@ This page is meant to provide supplemental support for development / documenting
 
 Here are some quick tutorials for tasks many people are likely to do:
 
-* [[How to write a new importer]]
+* [How to write a new importer](How to write a new importer)
 
 Here's a page for planning the '''future''' of Gourmet:
-* [[TODO]]
-* [[Plugins]]
-* [[Interface Ideas|User Interface Ideas]]
-* [[File Format]]
+* [Plugins](Plugins)
+* [User Interface Ideas](Interface Ideas)
+* [File Format](File Format)
