@@ -37,7 +37,7 @@ Currently, our most pressing issues are:
  * Some way to donate would be also nice (PayPal, gittip.com, Flattr,...?)
 * Bug triaging. We have about [230 open issues](https://github.com/thinkle/gourmet/issues), and some of them are a couple of years old and have already been fixed. Some help in tagging, commenting, and ideally closing bugs is very welcome! (Note that to close a bug, you should really be sure it's okay to do so because you have tested Gourmet to work under the same conditions the bug reporter did.)
 
-Make sure to also check out our [0.16 milestone](https://github.com/thinkle/gourmet/issues?labels=&milestone=1&page=1&state=open).
+Make sure to also check out our [0.17 milestone](https://github.com/thinkle/gourmet/issues?labels=&milestone=2&page=1&state=open).
 
 More nifty ideas can be found via the [gsoc-idea label](https://github.com/thinkle/gourmet/issues?labels=gsoc-idea&page=1&state=open).
 
