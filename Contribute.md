@@ -13,12 +13,7 @@ Our introductory material to the source code is currently rather sparse, but you
 To get started, why not check out our list of [list of bugs tagged 'easy'](https://github.com/thinkle/gourmet/issues?labels=easy&page=1&state=open)?
 
 Currently, our most pressing issues are:
-* [Release a Windows version](https://github.com/thinkle/gourmet/issues/76). We should actually come up with a regular process whereby windows version will be released shortly after or with regular releases.
-  * As an alternative to NSIS, we might want to check out [WIX](http://wix.sf.net), which produces actual .msi installers that are able to do some nift things, as for example take care of upgrades etc.
 * [Release a mac version](https://github.com/thinkle/gourmet/issues/704).
-* Clean up build chain. 
- * We should merge setup_win.py into setup.py (once we can produce a functional Windows installer again, that is!)
- * Plus, `.desktop` files etc. shouldn't be installed under Windows. At some later time, I'd like to tackle [issue #679](https://github.com/thinkle/gourmet/issues/679).
 * Code cleanup. 
  * Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk components as in [gourmet/gtk_extras/dialog_extras.py](../blob/master/gourmet/gtk_extras/dialog_extras.py), database backends, etc).
  * Also, there are still large portions of commented-out code where something already got replaced by something else, 
