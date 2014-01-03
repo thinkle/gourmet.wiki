@@ -22,6 +22,7 @@ Currently, our most pressing issues are:
  * Clean up files names which currently are a mixture of camelCaps and under\_scores, plus some rather obscure abbreviations.
  * Use pyflakes, pylint or pychecker etc. to detect unnecessary imports etc. I find it _very_ useful to use e.g. the Eclipse IDE with PyDev which features inline pylint checks!
  * Stick to [PEP 8](http://www.python.org/dev/peps/pep-0008/) conventions, e.g. by running [autopep8](https://pypi.python.org/pypi/autopep8/) on existing code.
+ * Use [CloneDigger](http://clonedigger.sourceforge.net/) to find duplicate code and remove redundancies.
 * Write tests. Being the recognized cure for regressions, we could really use some automated testing. There seem to be have been some related efforts spread across the code, but the goal should really be tests that cover pretty much all functionality, and that are run regularly (particularly before releasing) to check if anything is broken (see the TESTS file). We should use some standard Python (and PyGTK) unit test framework to implement this.
 * We could also use some more documentation, both for users and for developers (i.e. by adding comments to the source code).
 * We'd like to turn our current [web page](http://thinkle.github.com/gourmet/) into an actual web _site_. To work on the web site, just fork our repo and check out the gh-pages branch.
