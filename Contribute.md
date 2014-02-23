@@ -13,6 +13,7 @@ Our introductory material to the source code is currently rather sparse, but you
 To get started, why not check out our list of [list of bugs tagged 'easy'](https://github.com/thinkle/gourmet/issues?labels=easy&page=1&state=open)?
 
 Currently, our most pressing issues are:
+* Windows Printing. See issue #708 
 * [Release a mac version](https://github.com/thinkle/gourmet/issues/704).
 * Code cleanup. 
  * Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk components as in [gourmet/gtk_extras/dialog_extras.py](../blob/master/gourmet/gtk_extras/dialog_extras.py), database backends, etc).
