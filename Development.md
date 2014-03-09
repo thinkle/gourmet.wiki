@@ -1,5 +1,7 @@
 This page is meant to provide supplemental support for development / documenting gourmet code.
 
+For starters, please consult the [CODING.md](../blob/master/CODING.md) file.
+
 Here are some quick tutorials for tasks many people are likely to do:
 
 * [How to write a new importer](How to write a new importer)
