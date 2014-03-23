@@ -54,20 +54,3 @@ Repeat as necessary until you have all of the necessary packages installed, incl
 To run Gourmet, you will need to type gourmet from the terminal:
 
     $ gourmet
-
-
-Using MacPorts
-==============
-
-To build gourmet from source, you can install the required dependencies by running
-
-    sudo port install python27 py27-gtk py27-sqlalchemy py27-pil py27-elib.intl py27-distutils-extra intltool py27-reportlab py27-poppler py27-gtkspell py27-gst-python py27-beautifulsoup
-
-Then, get gourmet's source, `cd` to its directory, and run
-
-    sudo /opt/local/bin/python setup.py install
-    sudo ln -s /opt/local/Library/Frameworks/Python.framework/Versions/2.7/share/gourmet/ gourmet
-
-You should then be able to launch gourmet by running
-
-    /opt/local/Library/Frameworks/Python.framework/Versions/2.7/bin/gourmet
