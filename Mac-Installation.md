@@ -57,6 +57,7 @@ To run Gourmet, you will need to type gourmet from the terminal:
 
     $ gourmet
 
+
 Using MacPorts
 ==============
 
