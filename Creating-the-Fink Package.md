@@ -25,7 +25,7 @@ Now you can install gourmet and run it to make sure it worked!
     No gnome player
     No windows player
     Player is  gourmet.sound.Player
-    ...</pre>
+    ...
 
 Further resources:
 * http://finkproject.org/doc/packaging/index.php
