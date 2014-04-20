@@ -5,7 +5,6 @@ For starters, please consult the [CODING.md](../blob/master/CODING.md) file.
 Here are some quick tutorials for tasks many people are likely to do:
 
 * [How to write a new importer](How to write a new importer)
-* [Creating the Fink Package](Creating the Fink Package)
 
 Here's a page for planning the '''future''' of Gourmet:
 * [Plugins](Plugins)
