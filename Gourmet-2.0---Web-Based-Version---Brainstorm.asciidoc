@@ -37,42 +37,46 @@ Let's think through the interface the backend has to expose...
 -  importFile
 -  importRecipe
 
-
-    Recipe {
-      title : '',
-      source : {
-	 url : '',
-	 name : '',
-	 details : HTMLBlob,
-      },
-      preptime : Time,
-      cooktime : Time,
-      totaltime : Time,
-      notes : {
-	 'head':HTMLBlob,
-	 'foot':HTMLBlob,
-      },
-      image : source-url (or CDATA),
-      steps : [
-	 {label:'',content:HTMLBlob},
-	 {label:'',content:HTMLBlob},
-	 {label:'',content:HTMLBlob},
-      ],
-    }
-
-
-
-
 ***RecipeDatabase***
 -  searchRecipes(q)
 -  getRecipe(id)
 -  importRecipe(url)
 -  getImage(image-id)
+- getShortRec* (id) 
+
+(*I think we will likely want to make a lower-data version of getRecipe available that would omit all the starred attributes below and be useful for things like listing search results etc.) 
+----
+     Recipe {
+       title : '',
+       source : {
+ 	 url : '',
+ 	 name : '',
+ 	 details : HTMLBlob,
+       },
+       preptime : Time,
+       cooktime : Time,
+       totaltime : Time,
+       notes* : {
+ 	 'head':HTMLBlob,
+ 	 'foot':HTMLBlob,
+       },
+       thumb : source-url (or CDATA),
+       image* : source-url (or CDATA),
+       steps* : [
+  	 {label:'',content:HTMLBlob},
+ 	 {label:'',content:HTMLBlob},
+ 	 {label:'',content:HTMLBlob},
+       ],
+       ingredients* : [Ingredient, Ingredient, ...]
+     }
+----
+
 
 ***IngredientDatabase***
+
 -  getIngredients(recipe-id)
 -  lookupKey (ing item)
-
+----
     Ingredient {
        amount : NUMBER,
        unit : '',
@@ -82,14 +86,18 @@ Let's think through the interface the backend has to expose...
        grams : undefined, // if we have density information
        recipeId : null, // for recipes as ingredients
     }
-
+----
 
 ***And our first, prototypical plugin is the nutritional plugin, which will add...***
+To the backend...
 -  getNutrients (ing key)
 -  guessNutrients (ing item)
 -  associateNutrients (ing, nutritionalKey)
 
+To the frontend...
+- NutritionalInfoView
 
+----
     NutLink {
       ingkey : '',
       nutkey : '',
@@ -101,4 +109,4 @@ Let's think through the interface the backend has to expose...
       satfat : {amt:3.4,unit:'g'},
       ...
     }
-
+----
