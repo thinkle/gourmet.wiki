@@ -37,7 +37,7 @@ Let's think through the interface the backend has to expose...
 -  importFile
 -  importRecipe
 
-Recipe {
+++Recipe {
   title : '',
   source : {
      url : '',
