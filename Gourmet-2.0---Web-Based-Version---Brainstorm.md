@@ -37,27 +37,30 @@ Let's think through the interface the backend has to expose...
 -  importFile
 -  importRecipe
 
-++Recipe {
-  title : '',
-  source : {
-     url : '',
-     name : '',
-     details : HTMLBlob,
-  },
-  preptime : Time,
-  cooktime : Time,
-  totaltime : Time,
-  notes : {
-     'head':HTMLBlob,
-     'foot':HTMLBlob,
-  },
-  image : source-url (or CDATA),
-  steps : [
-     {label:'',content:HTMLBlob},
-     {label:'',content:HTMLBlob},
-     {label:'',content:HTMLBlob},
-  ],
-}
+
+    Recipe {
+      title : '',
+      source : {
+	 url : '',
+	 name : '',
+	 details : HTMLBlob,
+      },
+      preptime : Time,
+      cooktime : Time,
+      totaltime : Time,
+      notes : {
+	 'head':HTMLBlob,
+	 'foot':HTMLBlob,
+      },
+      image : source-url (or CDATA),
+      steps : [
+	 {label:'',content:HTMLBlob},
+	 {label:'',content:HTMLBlob},
+	 {label:'',content:HTMLBlob},
+      ],
+    }
+
+
 
 
 ***RecipeDatabase***
@@ -70,29 +73,32 @@ Let's think through the interface the backend has to expose...
 -  getIngredients(recipe-id)
 -  lookupKey (ing item)
 
-Ingredient {
-   amount : NUMBER,
-   unit : '',
-   item : '',
-   prep : '',
-   ingkey : '',
-   grams : undefined, // if we have density information
-   recipeId : null, // for recipes as ingredients
-}
+    Ingredient {
+       amount : NUMBER,
+       unit : '',
+       item : '',
+       prep : '',
+       ingkey : '',
+       grams : undefined, // if we have density information
+       recipeId : null, // for recipes as ingredients
+    }
+
 
 ***And our first, prototypical plugin is the nutritional plugin, which will add...***
 -  getNutrients (ing key)
 -  guessNutrients (ing item)
 -  associateNutrients (ing, nutritionalKey)
 
-NutLink {
-  ingkey : '',
-  nutkey : '',
-}
 
-NutInfo {
-  nutkey : '',
-  kcal : {amt:127,unit:'calorie'},
-  satfat : {amt:3.4,unit:'g'},
-  ...
-}
+    NutLink {
+      ingkey : '',
+      nutkey : '',
+    }
+
+    NutInfo {
+      nutkey : '',
+      kcal : {amt:127,unit:'calorie'},
+      satfat : {amt:3.4,unit:'g'},
+      ...
+    }
+
