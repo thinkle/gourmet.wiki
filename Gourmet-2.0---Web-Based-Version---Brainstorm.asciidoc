@@ -4,30 +4,20 @@ Gourmet Web-Based Plan:
 
 At a high level, we distribute Gourmet in the following way:
 
--  Front-end is HTML5 based hybrid development for distribution to web
-  + mobile + desktop app on web.
+-  Front-end is HTML5/JS-based hybrid development for distribution to web
+  + mobile + desktop app. 
 
--  Importing needs help from a chrome extension to parse recipes on the
-  page. Chrome extension can be extensible (recipes?) and push out
-  structured data for Gourmet etc.
+-  Backend supports storing information "in the cloud" (on a server). An ideal backend might grow quite flexible, supporting offline and online storage, for example, or both private and public recipes. Ideally moving the backend to the cloud would allow us to aggregate user data in a way that could make Gourmet smarter about, for example, recognizing ingredients for combination in shopping lists or for calculating nutritional information. That said, our commitment to freedom means that users would be able to run their own server if they prefer and still have a fully functioning Gourmet. 
 
--  Backend is flexible data-store (web-based? python-based? who care
-  based?) and supports sharing of information online. An ideal backend
-  might grow quite flexible, supporting offline and online storage,
-  for example, or both private and public recipes.
+-  Importing recipes smoothly will almost certainly need help from a browser extension (or possibly bookmarklet) that lets users parse recipes on the page and send them to Gourmet. Recipe import is a prime area for collaboration and would need to be extensible and allow users to submit "recipes" for data scraping.
 
 Funding/Open Source/How do you do open-source web apps?
 
--  Code is open source, built with a plugin architecture to encourage
-expanding feature sets and collaborative hacking
+-  Code is open source, built with a plugin architecture to encourage expanding feature sets and collaborative hacking
 
--  Shared server is subscription-supported or ad-supported. Data is
-  always available for download in interoperable format. You can run
-  your own server if you want to and run all the code on your own
-  (just without an app in the app store etc.)
+-  Shared server is subscription-supported or ad-supported. Data is always available for download in interoperable format (this is my non-negotiable: you need to own your data at the end of the day). You can run your own server if you want to and run all the code on your own, but I would have to maintain official versions in various app-stores, extension registries, etc.
 
--  Users can share data w/ each other which will build a crowdsourced database for
-  more efficient looking up of ingredient keys, parsing of webpages, etc.
+-  Users can share data w/ each other which will build a crowdsourced database for more efficient looking up of ingredient keys, parsing of webpages, etc.
 
 **Backend Plan**
 Let's think through the interface the backend has to expose...
