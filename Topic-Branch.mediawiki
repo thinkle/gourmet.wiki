@@ -9,7 +9,7 @@ A “topic” branch is a separate branch that you use when working on a single 
 * if you receive feedback on your pull request, having all the related changes grouped together in a topic makes it easy to tweak them and resubmit
 * working on a topic branch makes it easy to refactor a patch series into a logical, clear, clean sequence, which in turn makes your contribution easier to review and more likely to be included
 
-So, for all of these reasons it’s recommended to use a topic branch for preparing submissions even for simple contributions like single-commit bugfixes and the like.
+So, for all of these reasons it’s recommended to use a topic branch for preparing submissions even for simple contributions like single-commit bug fixes and the like.
 
 == Basic topic branch workflow ==
 
