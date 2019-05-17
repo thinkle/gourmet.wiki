@@ -22,7 +22,7 @@ Gourmet's source code is hosted at [https://github.com/thinkle/gourmet GitHub]. 
  git clone https://github.com/thinkle/gourmet.git
 </pre>
 
-=== Create a new topic submission ===
+=== Create a new submission ===
 <pre>
  # make sure that you're on your local "master" branch
  git checkout master
