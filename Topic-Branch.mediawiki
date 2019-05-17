@@ -34,9 +34,10 @@ Gourmet's source code is hosted at [https://github.com/thinkle/gourmet GitHub]. 
  # (obviously you'd pick a more descriptive name)
  git checkout -b my_topic_branch
 
- # now work on your submission, staging and committing your changes along the way
- git add some_topic.py
- git commit
+ # now work on your submission: edit, stage and commit your changes along the way
+ git status           # View the state of the repo
+ git add <some_file>  # Stage a file
+ git commit           # Commit a file
  ...
 
  # when ready, push your changes to GitHub
