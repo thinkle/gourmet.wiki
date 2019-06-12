@@ -19,7 +19,7 @@ Let’s assume you are working in a clone of the Gourmet repository. If you set 
 Gourmet's source code is hosted at [https://github.com/thinkle/gourmet GitHub]. You can clone it by opening a command prompt and typing:
 
 <pre>
- git clone https://github.com/thinkle/gourmet.git
+ git clone https://github.com/<username>/gourmet.git
 </pre>
 
 === Create a new submission ===
