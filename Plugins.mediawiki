@@ -15,7 +15,7 @@ The basic plugin architecture of Gourmet is based in two main sets of classes:
 
 Each Pluggable class accepts a certain subset of Plugin base classes as plugins. Any plugin registered with Gourmet of that class will be registered with the base class. Every feature of Gourmet that a plugin writer could want access will need to subclass Pluggable. For example, the recipe card view is a pluggable, the database masterclass is a plugin, and so on. The Pluggable classes all access plugins through the singleton MasterLoader class (plugin_gui.PluginChooser provides a dialog that users use to enable and disable plugins).
 
-Note that each Plugin class provides a plugin to *one* aspect of Gourmet. However, what a *user* thinks of as a plugin will often comprise many different Plugin classes -- the nutrition plugin, for example, must provide different classes to plug in to the database, (DatabasePlugin), the recipe card (RecipeCardPlugin), the base exporters (BaseExporterPlugin), etc.
+Note that each Plugin class provides a plugin to '''one''' aspect of Gourmet. However, what a '''user''' thinks of as a plugin will often comprise many different Plugin classes -- the nutrition plugin, for example, must provide different classes to plug in to the database, (DatabasePlugin), the recipe card (RecipeCardPlugin), the base exporters (BaseExporterPlugin), etc.
 
 ==What Goes Into a Plugin==
 Plugins that ship with Gourmet are located in the <code>gourmet/plugins/</code> directory. If you want to experiment with a plugin, you can add the plugin to your local gourmet directory in the <code>plugins</code> subdirectory  (e.g. <code>~/.gourmet/plugins</code> on Linux and <code>%APPDATA%\gourmet</code> on Windows). 
